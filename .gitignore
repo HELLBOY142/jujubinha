@@ -56,3 +56,6 @@ dist/
 !web/backend/dist/
 web/backend/dist/*
 !web/backend/dist/.gitkeep
+.env
+*.env
+config.json
